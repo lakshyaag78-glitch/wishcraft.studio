@@ -34,5 +34,9 @@ Error generating stack: `+F.message+`
 </head>
   <body>
     <div id="root"></div>
+    <script type="module">
+      import { inject } from 'https://cdn.jsdelivr.net/npm/@vercel/analytics@1/dist/index.js';
+      inject();
+    </script>
   </body>
 </html>
